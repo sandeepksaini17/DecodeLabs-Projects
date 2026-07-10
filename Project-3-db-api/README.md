@@ -116,3 +116,10 @@ curl -X POST http://localhost:3000/api/readers \
   -H "Content-Type: application/json" \
   -d '{"name":"Dupe","email":"priya@example.com"}'
 ```
+
+project photos => 
+<img width="1920" height="1080" alt="Screenshot 2026-07-10 215529" src="https://github.com/user-attachments/assets/ae837079-e4cd-47a5-b35f-07a1491d9221" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-10 215636" src="https://github.com/user-attachments/assets/a36dbac3-8f57-4a91-bd94-ff15fec385d0" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-10 215557" src="https://github.com/user-attachments/assets/6dd041e1-c4a0-4a6c-bdef-26d6bc7b9ffb" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-10 215720" src="https://github.com/user-attachments/assets/b58acea1-9f8e-4bb9-94db-c66ce55a46f0" />
+
