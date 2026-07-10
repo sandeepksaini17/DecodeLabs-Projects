@@ -38,3 +38,8 @@ Just open `index.html` in any browser. No build step, no server required.
 
 Each book card has a folded-corner "page curl" as its signature visual
 detail.
+
+project photos => 
+<img width="1920" height="1080" alt="Screenshot 2026-07-10 111442" src="https://github.com/user-attachments/assets/8759ddeb-4bd8-48ad-8d60-912b2d044fc0" />
+<img width="1920" height="1080" alt="Screenshot 2026-07-10 111454" src="https://github.com/user-attachments/assets/1ec0ee17-cbeb-4b4b-9e8b-69c7149fe6b1" />
+
