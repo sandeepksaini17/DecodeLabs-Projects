@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapters — Reading Tracker</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">📖</span>
+      Chapters
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+      <span class="bar-mid"></span>
+      <span class="visually-hidden">Toggle menu</span>
+    </button>
+  </div>
+  <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+    <div class="wrap">
+      <ul>
+        <li><a href="#library">Library</a></li>
+        <li><a href="#add-book-heading">Add a book</a></li>
+        <li><a href="#stats">Stats</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-heading">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Your reading, in one place</span>
+        <h1 id="hero-heading">Track every book from wishlist to finished.</h1>
+        <p class="hero-sub">Chapters keeps a running shelf of what you're reading, what's next, and what you've closed for good — no sign-up, no clutter, just your list.</p>
+        <div class="stat-row" id="stats" aria-label="Reading statistics">
+          <div class="stat-card">
+            <span class="stat-num" id="statTotal">0</span>
+            <span class="stat-label">Books tracked</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" id="statReading">0</span>
+            <span class="stat-label">Currently reading</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" id="statFinished">0</span>
+            <span class="stat-label">Finished</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="add-book" id="addBookForm" novalidate>
+        <h2 id="add-book-heading">Add a book</h2>
+        <div class="field-grid">
+          <div class="field">
+            <label for="titleInput">Title</label>
+            <input type="text" id="titleInput" name="title" placeholder="e.g. The Night Circus" required>
+          </div>
+          <div class="field">
+            <label for="authorInput">Author</label>
+            <input type="text" id="authorInput" name="author" placeholder="e.g. Erin Morgenstern" required>
+          </div>
+          <div class="field">
+            <label for="statusInput">Status</label>
+            <select id="statusInput" name="status">
+              <option value="wishlist">Wishlist</option>
+              <option value="reading" selected>Reading</option>
+              <option value="finished">Finished</option>
+            </select>
+          </div>
+        </div>
+        <div class="add-book-actions">
+          <button type="submit" class="btn btn-primary">
+            <span aria-hidden="true">+</span> Add to shelf
+          </button>
+        </div>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="library wrap" id="library" aria-labelledby="library-heading">
+    <div class="library-head">
+      <h2 id="library-heading">Your shelf</h2>
+      <div class="filter-chips" role="group" aria-label="Filter books by status">
+        <button class="chip" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" data-filter="reading" aria-pressed="false">Reading</button>
+        <button class="chip" data-filter="finished" aria-pressed="false">Finished</button>
+        <button class="chip" data-filter="wishlist" aria-pressed="false">Wishlist</button>
+      </div>
+    </div>
+
+    <div class="book-grid" id="bookGrid" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span class="footer-brand">Chapters</span>
+    <span class="footer-meta">Built with semantic HTML5, CSS Grid &amp; Flexbox, and vanilla JavaScript — no frameworks.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

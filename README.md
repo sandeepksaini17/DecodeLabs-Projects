@@ -75,3 +75,4 @@ Built as part of the DecodeLabs Full Stack Development Internship, Batch
 - 🌐 [decodelabs.tech](https://www.decodelabs.tech)
 - ✉️ decodelabs.tech@gmail.com
 - 📍 Greater Lucknow, India
+# DecodeLabs-Projects
